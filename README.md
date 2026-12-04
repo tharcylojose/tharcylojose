@@ -3,6 +3,7 @@
 **Engenharia de Dados & Desenvolvimento Back-end** • Graduando em **ADS @ CESAR School** (Recife, PE)
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio_Interativo-tharcylojose.github.io-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tharcylojose.github.io)
+[![Projetos Rodando](https://img.shields.io/badge/Ver_Projetos_Rodando-Docker_Live-10B981?style=for-the-badge&logo=docker&logoColor=white)](https://tharcylojose.github.io/#execucao)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-tharcylojose-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tharcylojose/)
 [![Gmail](https://img.shields.io/badge/E--mail-tharcylofilho1%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tharcylofilho1@gmail.com)
 
